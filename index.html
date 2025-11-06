@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nikitha Sai Rema Kottapalli - Tech Explorer | Emerging Developer | Mentor | Lifelong Learner">
+    <title>Nikitha Sai Rema Kottapalli | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content fade-in">
+                <h1 class="name">Nikitha Sai Rema Kottapalli</h1>
+                <p class="subtitle">Tech Explorer | Emerging Developer | Mentor | Lifelong Learner</p>
+                <div class="header-buttons">
+                    <a href="https://github.com/Nikitharema" target="_blank" class="btn btn-icon" aria-label="GitHub">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/nikitha-sai-rema-kottapalli-2020a8250" target="_blank" class="btn btn-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://drive.google.com/file/d/1YB_wRur2onvmvrDe4K7DShc1i0b7TKQY/view?usp=drivesdk" class="btn btn-primary" id="resumeBtn">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="grid-layout">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- About Section -->
+                    <section class="section about-section fade-in">
+                        <h2 class="section-title">
+                            <i class="fas fa-user"></i> About Me
+                        </h2>
+                        <div class="about-content">
+                            <p class="about-text">
+                                I'm a passionate and self-driven individual who loves turning ideas into impactful digital solutions. My journey blends technology, creativity, and teamwork — from leading projects to mentoring others.
+                            </p>
+                            <p class="about-text">
+                                Currently working as a <strong>Mentor</strong>, I enjoy guiding learners while continuously exploring new technologies in software development, AI, and web innovation. I'm open to collaborating on new projects and seeking <strong>entry-level opportunities</strong> where I can contribute, learn, and grow as part of a forward-thinking team that values creativity and curiosity.
+                            </p>
+                            <div class="skills-container">
+                                <h3 class="skills-title">Skills</h3>
+                                <div class="skills-grid">
+                                    <span class="skill-badge">Python</span>
+                                    <span class="skill-badge">SQL</span>
+                                    <span class="skill-badge">AI Tools</span>
+                                    <span class="skill-badge">Git</span>
+                                    <span class="skill-badge">Problem Solving</span>
+                                    <span class="skill-badge">DevOps (Basics)</span>
+                                    <span class="skill-badge">Mentoring</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Education Section -->
+                    <section class="section education-section fade-in">
+                        <h2 class="section-title">
+                            <i class="fas fa-graduation-cap"></i> Education
+                        </h2>
+                        <div class="education-timeline">
+                            <div class="education-item">
+                                <div class="education-header">
+                                    <h3 class="education-degree">B.Tech (Electronics & Communication Engineering)</h3>
+                                    <span class="education-duration">2021 – 2025</span>
+                                </div>
+                                <p class="education-institution">Pragati Engineering College, Surampalem</p>
+                                <p class="education-performance"><strong>CGPA:</strong> 8.7</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-header">
+                                    <h3 class="education-degree">Intermediate (MPC)</h3>
+                                    <span class="education-duration">2019 – 2021</span>
+                                </div>
+                                <p class="education-institution">Sri Chaitanya Junior College</p>
+                                <p class="education-performance"><strong>Percentage:</strong> 83.4%</p>
+                            </div>
+                            <div class="education-item">
+                                <div class="education-header">
+                                    <h3 class="education-degree">SSC</h3>
+                                    <span class="education-duration">2018 – 2019</span>
+                                </div>
+                                <p class="education-institution">Narayana High School</p>
+                                <p class="education-performance"><strong>CGPA:</strong> 9.8</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column -->
+                <div class="right-column">
+                    <!-- Projects Section -->
+                    <section class="section projects-section fade-in">
+                        <h2 class="section-title">
+                            <i class="fas fa-code"></i> Projects
+                        </h2>
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="python">Python</button>
+                            <button class="filter-btn" data-filter="angular">Angular</button>
+                            <button class="filter-btn" data-filter="net">.NET</button>
+                            <button class="filter-btn" data-filter="verilog">Verilog</button>
+                        </div>
+                        <div class="projects-grid" id="projectsGrid">
+                            <!-- Projects will be dynamically inserted here -->
+                        </div>
+                    </section>
+
+                    <!-- Certifications Section -->
+                    <section class="section certifications-section fade-in">
+                        <h2 class="section-title">
+                            <i class="fas fa-certificate"></i> Certifications
+                        </h2>
+                        <div class="certifications-grid" id="certificationsGrid">
+                            <!-- Certifications will be dynamically inserted here -->
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Copyright © 2025 Nikitha Sai Rema Kottapalli</p>
+            <div class="footer-links">
+                <a href="mailto:nikitharema@gmail.com" class="footer-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/Nikitharema" target="_blank" class="footer-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/nikitha-sai-rema-kottapalli-2020a8250" target="_blank" class="footer-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <p class="modal-description" id="modalDescription"></p>
+            <div class="modal-tech" id="modalTech"></div>
+            <p class="modal-role" id="modalRole"></p>
+            <a href="#" target="_blank" class="btn btn-primary modal-link" id="modalLink" style="display: none;">
+                <i class="fas fa-external-link-alt"></i> View Project
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
